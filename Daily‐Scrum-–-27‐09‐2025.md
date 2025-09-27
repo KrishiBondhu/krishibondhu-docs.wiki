@@ -1,0 +1,35 @@
+# Daily Scrum – 27-09-2025
+
+---
+
+## 👥 Team Updates
+
+### 👤 Md Abu Rayhan (Project Manager, UI/UX Designer)
+- **Yesterday:**  
+- **Today:**  
+- **Blocker:**  
+
+### 👤 Md Fardullah (Mobile App Developer & Tester)
+- **Yesterday:**  
+- **Today:**  
+- **Blocker:**  
+
+### 👤 Md. Ibrahim (Backend Engineer)
+- **Yesterday:**  
+- **Today:**  
+- **Blocker:**  
+
+### 👤 Md Jubaer (Database Engineer)
+- **Yesterday:**  
+- **Today:**  
+- **Blocker:**  
+
+### 👤 Shariful Islam Sakib (Research & Documentation)
+- **Yesterday:**  
+- **Today:**  
+- **Blocker:**  
+
+---
+
+## 📌 Notes / Decisions
+- 
