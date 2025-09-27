@@ -5,9 +5,9 @@
 ## 👥 Team Updates
 
 ### 👤 Md Abu Rayhan (Project Manager, UI/UX Designer)
-- **Yesterday:**  
-- **Today:**  
-- **Blocker:**  
+- **Yesterday:* Setup environment for UI/UX design*  
+- **Today:* Will work on login page UI*  
+- **Blocker:*none*  
 
 ### 👤 Md Fardullah (Mobile App Developer & Tester)
 - **Yesterday:**  
