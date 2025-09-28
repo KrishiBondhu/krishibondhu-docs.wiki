@@ -20,8 +20,8 @@
 - Blocker: None 
 
 ### 👤 Md Jubaer (Database Engineer)
-- Yesterday: Studied on different activities 
-- Today: Will find out suitable actors for Swimlanes 
+- Yesterday: Identified suitable actors for swimlanes.
+- Today: Will draft the activity diagram with swimlanes based on actors.
 - Blocker: None   
 
 ### 👤 Shariful Islam Sakib (Research & Documentation)
