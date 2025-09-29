@@ -1,0 +1,35 @@
+# Daily Scrum – 29-09-2025
+
+---
+
+## 👥 Team Updates
+
+### 👤 Md Abu Rayhan (Project Manager, UI/UX Designer)
+- Yesterday: Setup environment for UI/UX design 
+- Today: Will work on Splash Screen UI 
+- Blocker : None 
+
+### 👤 Md Fardullah (Mobile App Developer & Tester)
+- Yesterday: Identified the main classes for the Krishi Bondhu app 
+- Today: going to design the User Management classes with attributes and relationships
+- Blocker: None 
+
+### 👤 Md. Ibrahim (Backend Engineer)
+-  Yesterday: Gathered components   
+- Today: Will start woking on it  
+- Blocker: None 
+
+### 👤 Md Jubaer (Database Engineer)
+- Yesterday: Identified suitable actors for swimlanes.
+- Today: Will draft the activity diagram with swimlanes based on actors.
+- Blocker: None   
+
+### 👤 Shariful Islam Sakib (Research & Documentation)
+- Yesterday: Studied about Coding Standards 
+- Today: Will work on it 
+- Blocker: None 
+
+---
+
+## 📌 Notes / Decisions
+- 
