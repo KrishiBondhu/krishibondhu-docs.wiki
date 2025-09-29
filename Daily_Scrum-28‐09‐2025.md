@@ -11,7 +11,7 @@
 
 ### 👤 Md Fardullah (Mobile App Developer & Tester)
 - Yesterday: Identified the main classes for the Krishi Bondhu app 
-- Today: will identify modules & main classes
+- Today: going to design the User Management classes with attributes and relationships
 - Blocker: None 
 
 ### 👤 Md. Ibrahim (Backend Engineer)
