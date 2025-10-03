@@ -16,8 +16,8 @@
 
 ### 👤 Md. Ibrahim (Backend Engineer)
 - Yesterday: Familiarized with backend components
-- Today: Started working on backend modules
-- Blocker: None 
+- Today: Creating the backend component diagram
+- Blocker: None
 
 ### 👤 Md Jubaer (Database Engineer)
 - Yesterday: Identified suitable actors for swimlanes.
