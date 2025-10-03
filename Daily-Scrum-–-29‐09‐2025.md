@@ -15,8 +15,8 @@
 - Blocker: None 
 
 ### 👤 Md. Ibrahim (Backend Engineer)
-- Yesterday: Created the backend component diagram
-- Today: Developing classes for Dashboard
+- Yesterday: Completed the backend component diagram
+- Today: Defining backend modules and detailing their interactions for implementation planning
 - Blocker: None
 
 ### 👤 Md Jubaer (Database Engineer)
