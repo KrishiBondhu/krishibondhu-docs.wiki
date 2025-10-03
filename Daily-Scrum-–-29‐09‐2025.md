@@ -17,7 +17,7 @@
 ### 👤 Md. Ibrahim (Backend Engineer)
 - Yesterday: Completed the backend component diagram
 - Today: Defining backend modules and detailing their interactions for implementation planning
-- Blocker: None
+- Blocker: Waiting for clarification on module responsibilities
 
 ### 👤 Md Jubaer (Database Engineer)
 - Yesterday: Starting the diagram
