@@ -15,9 +15,9 @@
 - Blocker: None 
 
 ### 👤 Md. Ibrahim (Backend Engineer)
--  Yesterday: Gathered components   
-- Today: Will start woking on it  
-- Blocker: None 
+- Yesterday: Worked on the User Management (Login) module
+- Today: Implementing the Dashboard module and integrating it with the login system
+- Blocker: Waiting for front-end interface details 
 
 ### 👤 Md Jubaer (Database Engineer)
 - Yesterday: Working on the diagram
