@@ -15,8 +15,8 @@
 - Blocker: None 
 
 ### 👤 Md. Ibrahim (Backend Engineer)
--  Yesterday: Gathered components   
-- Today: Will start woking on it  
+- Yesterday: Defined backend modules and detailed their interactions
+- Today: Starting implementation of backend services
 - Blocker: None 
 
 ### 👤 Md Jubaer (Database Engineer)
