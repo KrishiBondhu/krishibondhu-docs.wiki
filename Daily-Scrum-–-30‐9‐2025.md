@@ -17,8 +17,7 @@
 ### 👤 Md. Ibrahim (Backend Engineer)
 - Yesterday: Defined backend modules and detailed their interactions
 - Today: Starting implementation of backend services
-- Blocker: None 
-
+- Blocker: Waiting for external API documentation
 ### 👤 Md Jubaer (Database Engineer)
 - Yesterday: Working on the diagram
 - Today: Working on it
