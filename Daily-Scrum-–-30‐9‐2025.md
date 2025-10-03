@@ -1,4 +1,4 @@
-# Daily Scrum – 30-10-2025
+# Daily Scrum – 30-9-2025
 
 ---
 
