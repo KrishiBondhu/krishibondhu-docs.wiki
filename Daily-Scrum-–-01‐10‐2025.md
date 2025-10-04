@@ -5,7 +5,7 @@
 ## 👥 Team Updates
 
 ### 👤 Md Abu Rayhan (Project Manager, UI/UX Designer)
-- Yesterday: Setup environment for UI/UX design 
+- Yesterday: Completed Onboarding Screen3
 - Today: Will work on Splash Screen UI 
 - Blocker : None 
 
