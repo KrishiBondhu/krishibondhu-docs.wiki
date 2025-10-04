@@ -5,9 +5,9 @@
 ## 👥 Team Updates
 
 ### 👤 Md Abu Rayhan (Project Manager, UI/UX Designer)
-- Yesterday: Setup environment for UI/UX design 
-- Today: Will work on Splash Screen UI 
-- Blocker : None 
+- Yesterday: Completed Splash Screen UI.
+- Today: Will work on Onboarding screen1.
+- Blocker : Faced problems with auto layout and give up several times. 
 
 ### 👤 Md Fardullah (Mobile App Developer & Tester)
 - Yesterday: designed the User Management classes with attributes and relationships
