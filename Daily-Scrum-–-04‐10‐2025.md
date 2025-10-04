@@ -21,7 +21,8 @@
 
 ### 👤 Md Jubaer (Database Engineer)
 - Yesterday: Working on the diagram
-- Today: Working on it
+- Today:Activity diagram complete
+
 - Blocker: None   
 
 ### 👤 Shariful Islam Sakib (Research & Documentation)
