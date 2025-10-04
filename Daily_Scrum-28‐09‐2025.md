@@ -5,8 +5,8 @@
 ## 👥 Team Updates
 
 ### 👤 Md Abu Rayhan (Project Manager, UI/UX Designer)
-- Yesterday: Setup environment for UI/UX design 
-- Today: Will work on Splash Screen UI 
+- Yesterday: Gathered all the component needed to start the design.
+- Today: Will set text and color variables and also work on Splash Screen UI.
 - Blocker : None 
 
 ### 👤 Md Fardullah (Mobile App Developer & Tester)
