@@ -11,7 +11,7 @@
 
 ### 👤 Md Fardullah (Mobile App Developer & Tester)
 - Yesterday: Collected project requirements 
-- Today: Identified the main classes for the Krishi Bondhu app 
+- Today: Will identify all classes
 - Blocker: None 
 
 ### 👤 Md. Ibrahim (Backend Engineer)
