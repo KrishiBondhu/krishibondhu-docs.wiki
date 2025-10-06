@@ -10,8 +10,8 @@
 - Blocker : Faced problems with auto layout and give up several times. 
 
 ### 👤 Md Fardullah (Mobile App Developer & Tester)
-- Yesterday: designed the User Management classes with attributes and relationships
-- Today: Creating classes for Dashboard and Marketplace
+- Yesterday: Completed initial relationships among classes.
+- Today: Will add multiplicities and refine associations.
 - Blocker: None 
 
 ### 👤 Md. Ibrahim (Backend Engineer)
