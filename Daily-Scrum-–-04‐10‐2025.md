@@ -10,8 +10,8 @@
 - Blocker : Faced difficulties with responsive design. 
 
 ### 👤 Md Fardullah (Mobile App Developer & Tester)
-- Yesterday: designed the User Management classes with attributes and relationships
-- Today: Creating classes for Dashboard and Marketplace
+- Yesterday:Finalized and verified the class diagram.
+- Today:Will present and explain class relationships.
 - Blocker: None 
 
 ### 👤 Md. Ibrahim (Backend Engineer)
