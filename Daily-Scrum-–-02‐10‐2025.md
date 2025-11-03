@@ -26,7 +26,7 @@
 
 ### 👤 Shariful Islam Sakib (Research & Documentation)
 - Yesterday: Preparing the diagram
-- Today: Will work on it 
+- Today: Doing work on it
 - Blocker: None 
 
 ---
