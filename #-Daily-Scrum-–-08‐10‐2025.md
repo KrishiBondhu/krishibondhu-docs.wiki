@@ -26,8 +26,8 @@
 - Blocker: None   
 
 ### 👤 Shariful Islam Sakib (Research & Documentation)
-- Yesterday: Studied about Coding Standards 
-- Today: Will work on it 
+- Yesterday: Working on the diagram 
+- Today: Use case diagram complete
 - Blocker: None 
 
 ---
